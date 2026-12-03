@@ -53,7 +53,7 @@ const skills = [
 ];
 
 const softSkills = [
-  { name: "Public Speaking", icon: "🎤" },
+  { name: { id: "Public Speaking", en: "Public Speaking" }, icon: "🎤" },
   { name: { id: "Komunikasi", en: "Communication" }, icon: "💬" },
   { name: { id: "Kerja Tim", en: "Teamwork" }, icon: "🤝" },
   { name: { id: "Leadership", en: "Leadership" }, icon: "📌" },
